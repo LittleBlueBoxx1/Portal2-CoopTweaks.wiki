@@ -12,3 +12,10 @@
 3. If you already have a "mapspawn.nut" script inside of the directory you put it in, rename the mapspawn from this mod to anything of your choosing
 4. Open the other "mapspawn.nut" script in any text editor of your choosing, and paste this line (Preferably within the first few lines): `IncludeScript("script path here")` where "script path here" is the path and name of the file including the .nut extension
     * For example, if you renamed the script to mapeditsScript.nut and then placed it into the mapedits folder, replace "script path here" with "mapedits/mapeditsScript.nut"
+
+## Caveats:
+### Method 1:
+* Easiest to install, but may overwrite mapspawn files if a different mod uses or requires its own
+
+### Method 2:
+* Hardest to install, but allows for more compatibility with other script related mods
