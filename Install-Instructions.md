@@ -5,10 +5,10 @@
 
 ## Install Method 2 (Raw Script Files):
 1. Download the raw scripts using the green code button, and clicking "Download ZIP"
-    A. Alternatively, Use the Releases tab to download the source code from there by clicking on either "scripts.zip" or "Source Code (zip)"
+    * Alternatively, Use the Releases tab to download the source code from there by clicking on either "scripts.zip" or "Source Code (zip)"
 2. Place "mapspawn.nut" and the "mapedits" folder into any main game directory's vscript folder
-    A. For example, if you wanted to place this in portal2_dlc2, you would need to navigate to portal2_dlc2/scripts/vscripts and then paste the folder and main script there
+    * For example, if you wanted to place this in portal2_dlc2, you would need to navigate to portal2_dlc2/scripts/vscripts and then paste the folder and main script there
 ### Method 2 Continued (Optional Mod Compatibility):
 3. If you already have a "mapspawn.nut" script inside of the directory you put it in, rename the mapspawn from this mod to anything of your choosing
 4. Open the other "mapspawn.nut" script in any text editor of your choosing, and paste this line (Preferably within the first few lines): `IncludeScript("script path here")` where "script path here" is the path and name of the file including the .nut extension
-    A. For example, if you renamed the script to mapeditsScript.nut and then placed it into the mapedits folder, replace "script path here" with "mapedits/mapeditsScript.nut"
+    * For example, if you renamed the script to mapeditsScript.nut and then placed it into the mapedits folder, replace "script path here" with "mapedits/mapeditsScript.nut"
